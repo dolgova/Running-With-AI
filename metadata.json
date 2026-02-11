@@ -1,0 +1,5 @@
+{
+  "description": "A Technical Solution Architect AI that guides users through discovery to classify requirements into specific Architecture Patterns (A/B/C/D). Generates professional multi-file local boilerplates using LlamaIndex and FastMCP.",
+  "requestFramePermissions": [],
+  "name": "Architect AI Studio"
+}
