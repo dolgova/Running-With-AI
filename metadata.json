@@ -1,5 +1,5 @@
 {
-  "description": "A Technical Solution Architect AI that guides users through discovery to classify requirements into specific Architecture Patterns (A/B/C/D). Generates professional multi-file local boilerplates using LlamaIndex and FastMCP.",
+  "description": "Advanced AI Architect Studio specialized in generating hardware-optimized Ollama-MCP projects. Features deep grounding against the 'patchy631/ai-engineering-hub' GitHub repository to find production-ready engineering patterns and MCP server templates.",
   "requestFramePermissions": [],
-  "name": "Architect AI Studio"
+  "name": "Local Architect Studio (Hub Grounded)"
 }
